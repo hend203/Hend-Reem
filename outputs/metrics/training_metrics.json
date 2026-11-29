@@ -1,0 +1,14 @@
+{
+    "epoch": [
+        1
+    ],
+    "loss_generator": [
+        4.4654062539339066
+    ],
+    "loss_discriminator": [
+        0.1312813496333547
+    ],
+    "samples_seen": [
+        2000
+    ]
+}

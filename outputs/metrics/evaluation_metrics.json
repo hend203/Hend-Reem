@@ -1,0 +1,8 @@
+{
+    "checkpoint_epoch": 1,
+    "num_generated_images": 64,
+    "generated_pixel_mean": -0.23172850906848907,
+    "generated_pixel_std": 0.19565613567829132,
+    "mean_discriminator_score": 0.05144522339105606,
+    "std_discriminator_score": 0.029361596331000328
+}

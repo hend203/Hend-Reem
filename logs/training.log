@@ -1,0 +1,10 @@
+2026-11-29 14:19:22,096 | INFO | Starting DCGAN training
+2026-11-29 14:19:22,097 | INFO | Device: cpu
+2026-11-29 14:19:23,367 | INFO | Dataset samples: 2000
+2026-11-29 14:19:23,384 | INFO | Generator initialized
+2026-11-29 14:19:23,384 | INFO | Discriminator initialized
+2026-11-29 14:19:23,623 | INFO | Epoch [1/1] Batch [0/32] Loss_D: 1.355607 Loss_G: 1.021377
+2026-11-29 14:19:25,711 | INFO | Epoch [1/1] Batch [10/32] Loss_D: 0.091361 Loss_G: 4.473490
+2026-11-29 14:19:27,841 | INFO | Epoch [1/1] Batch [20/32] Loss_D: 0.045442 Loss_G: 5.078667
+2026-11-29 14:19:30,110 | INFO | Epoch [1/1] Batch [30/32] Loss_D: 0.022906 Loss_G: 4.932955
+2026-11-29 14:19:30,722 | INFO | Epoch 1 completed | Avg D Loss: 0.131281 | Avg G Loss: 4.465406

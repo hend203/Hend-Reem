@@ -1,0 +1,25 @@
+﻿{
+    "experiment": "DCGAN_MNIST",
+    "seed": 42,
+    "device": "cpu",
+    "dataset": "MNIST",
+    "training": {
+        "epochs": 1,
+        "samples_seen": 2000,
+        "loss_generator": 4.4654062539339066,
+        "loss_discriminator": 0.1312813496333547
+    },
+    "evaluation": {
+        "checkpoint_epoch": 1,
+        "num_generated_images": 64,
+        "generated_pixel_mean": -0.23172850906848907,
+        "generated_pixel_std": 0.19565613567829132,
+        "mean_discriminator_score": 0.05144522339105606,
+        "std_discriminator_score": 0.029361596331000328
+    },
+    "sha256": {
+        "epoch_001.png": "6EB264F5D15C1B6C115593DEA2C6660023D918425C2D1A4C99F49971D9B0F787",
+        "dcgan_checkpoint.pth": "ABD3E03CD052F46E75A4EF49B1DD030E2E967B5AA3AAA058054CACCE0A3C6FF5",
+        "training_metrics.json": "85E98523C6455AFC6539EC2F496260966F28ABB8CB525F1AE62162D4B0281312"
+    }
+}
